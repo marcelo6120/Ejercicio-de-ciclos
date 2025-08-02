@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aumento de Sueldos</title>
+  <style>
+    body {
+      background-color: #f3f6fa;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+      margin: 0;
+    }
+
+    h2 {
+      color: #2c3e50;
+      margin-bottom: 20px;
+    }
+
+    button {
+      padding: 12px 24px;
+      font-size: 16px;
+      background-color: #2980b9;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #21618c;
+    }
+
+    #detalles {
+      margin-top: 25px;
+      width: 90%;
+      max-width: 600px;
+      background-color: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      color: #333;
+    }
+
+    #totales {
+      margin-top: 20px;
+      font-size: 18px;
+      color: #2d3436;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Calcular aumento de sueldos</h2>
+  <button onclick="calcularAumentos()">Iniciar</button>
+  <div id="detalles"></div>
+  <p id="totales"></p>
+
+  <script src="sueldos.js"></script>
+  <script src="cuarto.js"></script>
+</body>
+</html>
